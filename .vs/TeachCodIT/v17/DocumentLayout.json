@@ -1,0 +1,2092 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\tasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\tasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\progresschart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\progresschart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\progress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\progress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\solutions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\solutions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\students.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\students.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\studentcourseapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\studentcourseapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\studentcourseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\studentcourseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\userprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\userprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\achievements.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\achievements.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\course.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\course.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\mycourses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\mycourses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\tasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\tasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\lessons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\lessons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\options.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\options.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\edittask.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\edittask.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\createtask.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\createtask.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\singletask.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\singletask.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\lessontaskviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\lessontaskviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\modules.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\modules.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\dtos\\forgotpasswordresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\dtos\\forgotpasswordresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\moduleanalytics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\moduleanalytics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\courses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\courses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\account\\authorization.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\account\\authorization.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\studentdashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\studentdashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\dailyquests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\dailyquests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\editcourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\editcourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\createcourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\createcourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\analytics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\analytics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\teacheranalyticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\teacheranalyticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\progress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\progress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\lessontask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\lessontask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\reviewtask.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\reviewtask.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\codeexecutionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\codeexecutionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\dtos\\coderequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\dtos\\coderequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\gamificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\gamificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\userdailylogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\userdailylogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\userdailyquest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\userdailyquest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\achievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\achievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\userachievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\userachievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\roles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\roles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\dailyquests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\dailyquests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\courses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\courses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\achievements.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\achievements.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\dailylogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\dailylogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\lesson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\lesson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\weaktopics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\weaktopics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\leaderboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\leaderboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\student\\allcourses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\student\\allcourses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\setdeadline.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\setdeadline.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\editlesson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\editlesson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\createlesson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\createlesson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\editmodule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\editmodule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\teacher\\createmodule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\teacher\\createmodule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\createachievement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\createachievement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\createcourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\createcourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\createdailyquest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\createdailyquest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\createrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\createrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\deleteachievement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\deleteachievement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\deletecourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\deletecourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\deletedailyquest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\deletedailyquest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\deleterole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\deleterole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\deleteuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\deleteuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\editachievement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\editachievement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\editcourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\editcourse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\editdailyquest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\editdailyquest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\editrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\editrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\usertaskattemptapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\usertaskattemptapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\userapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\userapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\taskoptionapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\taskoptionapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\taskreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\taskreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\usertaskattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\usertaskattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\courseapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\courseapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\dailyquestapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\dailyquestapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\lessonapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\lessonapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\lessontaskapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\lessontaskapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\services\\moduleapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\services\\moduleapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\dailyquest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\dailyquest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\weaktopicviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\weaktopicviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\teachersettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\teachersettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\teacherprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\teacherprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\taskoptionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\taskoptionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\settingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\settingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\progresschartpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\progresschartpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\moduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\moduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\lessonviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\lessonviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\lessonitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\lessonitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\dailyloginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\dailyloginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\coursedetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\coursedetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\completequestrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\completequestrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\adminsettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\adminsettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\adminprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\adminprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|c:\\users\\\u0434\u0430\u0440\u0438\u043A\u043E\\source\\repos\\teachcodit\\teachcodit\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17EBA661-313A-46F7-911D-259D11FF6533}|TeachCodIT\\TeachCodIT.csproj|solutionrelative:teachcodit\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 313,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "TeachCodIT\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAEMEAAAAAAAAAAAAAEwEAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T13:33:45.013Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "TeachCodIT\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAI8BAAAAAAAAAAAswKwBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T18:04:16.082Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Solutions.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Solutions.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Solutions.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Solutions.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Solutions.cshtml",
+              "ViewState": "AgIAAKMBAAAAAAAAAAAAALcBAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T12:07:13.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Progress.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Progress.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\Progress.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Progress.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\Progress.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T05:58:27.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProgressChart.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\ProgressChart.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\ProgressChart.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\ProgressChart.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\ProgressChart.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T05:59:15.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tasks.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Tasks.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Tasks.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Tasks.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Tasks.cshtml",
+              "ViewState": "AgIAADUBAAAAAAAAAAAAwFABAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T21:48:25.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lesson.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Lesson.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\Lesson.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Lesson.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\Lesson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:24:40.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "TeachCodIT\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAUDAAAAAAAAAAAswK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T01:05:30.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Dashboard.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Dashboard.cshtml",
+              "ViewState": "AgIAALwDAAAAAAAAAAAAANQDAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T21:36:52.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentCourseApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\StudentCourseApiService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\StudentCourseApiService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\StudentCourseApiService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\StudentCourseApiService.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAwGwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T10:04:48.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentCourseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\StudentCourseViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\StudentCourseViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\StudentCourseViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\StudentCourseViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA7wCAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T10:12:03.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Profile.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Profile.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Profile.cshtml",
+              "ViewState": "AgIAAJMAAAAAAAAAAADwv5sAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:59:17.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Students.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Students.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Students.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Students.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Students.cshtml",
+              "ViewState": "AgIAAIgBAAAAAAAAAAAAAJ0BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T11:39:24.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Tasks.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Tasks.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\Tasks.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Tasks.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\Tasks.cshtml",
+              "ViewState": "AgIAADoBAAAAAAAAAAAiwGgBAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T05:57:35.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Lessons.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Lessons.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Lessons.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Lessons.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Lessons.cshtml",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAAwCABAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T21:44:53.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MyCourses.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\MyCourses.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\MyCourses.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\MyCourses.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\MyCourses.cshtml",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAAwB0BAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T05:56:33.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserProgress.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserProgress.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\UserProgress.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserProgress.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\UserProgress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:07:56.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Achievements.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Achievements.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\Achievements.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Achievements.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\Achievements.cshtml",
+              "ViewState": "AgIAADQCAAAAAAAAAAAAwEMCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T05:57:48.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Home.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\Home.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Home.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\Home.cshtml",
+              "ViewState": "AgIAAAkDAAAAAAAAAAAswFIEAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T13:20:10.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Course.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Course.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\Course.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Course.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\Course.cshtml",
+              "ViewState": "AgIAAGYBAAAAAAAAAAAAwHgBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:20:34.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditTask.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\EditTask.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\EditTask.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\EditTask.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\EditTask.cshtml",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAiwP8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T12:42:52.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateTask.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\CreateTask.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\CreateTask.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\CreateTask.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\CreateTask.cshtml",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAnwNMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:26:10.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Options.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Options.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Options.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Options.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Options.cshtml",
+              "ViewState": "AgIAAOIBAAAAAAAAAAAAAPQBAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T21:51:57.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SingleTask.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\SingleTask.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\SingleTask.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\SingleTask.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\SingleTask.cshtml",
+              "ViewState": "AgIAANMBAAAAAAAAAAAiwPcBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T10:58:12.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Modules.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Modules.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Modules.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Modules.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Modules.cshtml",
+              "ViewState": "AgIAADcBAAAAAAAAAAAYwE0BAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T21:42:34.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Settings.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Settings.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\Settings.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Settings.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\Settings.cshtml",
+              "ViewState": "AgIAAJ8CAAAAAAAAAAAAAK0CAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T14:29:13.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "TeachCodIT\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAcwPoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T17:30:17.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LessonTaskViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\LessonTaskViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\LessonTaskViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\LessonTaskViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\LessonTaskViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T19:25:28.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAABQBAAAAAAAAAAAYwCUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:10:08.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAHMBAAAAAAAAAAAiwIgBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:11:25.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Profile.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Profile.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\Profile.cshtml",
+              "ViewState": "AgIAAJwCAAAAAAAAAAAqwKkCAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T14:29:04.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ForgotPasswordResponse.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\DTOs\\ForgotPasswordResponse.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\DTOs\\ForgotPasswordResponse.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\DTOs\\ForgotPasswordResponse.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\DTOs\\ForgotPasswordResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T16:46:56.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Settings.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Settings.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\Settings.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Settings.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\Settings.cshtml",
+              "ViewState": "AgIAAOkBAAAAAAAAAAAAAPYBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:58:05.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Profile.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Profile.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\Profile.cshtml",
+              "ViewState": "AgIAACoCAAAAAAAAAAAAADwCAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:57:19.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ModuleAnalytics.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\ModuleAnalytics.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\ModuleAnalytics.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\ModuleAnalytics.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\ModuleAnalytics.cshtml",
+              "ViewState": "AgIAAIYCAAAAAAAAAAAAAPMBAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T21:24:24.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Courses.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Courses.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Courses.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Courses.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Courses.cshtml",
+              "ViewState": "AgIAADwBAAAAAAAAAAAAAFIBAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:24:32.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\User.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\User.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA/wCUAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:10:32.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Authorization.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Account\\Authorization.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Account\\Authorization.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Account\\Authorization.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Account\\Authorization.cshtml",
+              "ViewState": "AgIAAAsCAAAAAAAAAAAAwBwCAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:08:44.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\EmailService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:04:07.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\appsettings.json",
+              "RelativeDocumentMoniker": "TeachCodIT\\appsettings.json",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\appsettings.json",
+              "RelativeToolTip": "TeachCodIT\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-23T16:59:22.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "StudentDashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\StudentDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\StudentDashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\StudentDashboardViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\StudentDashboardViewModel.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAA3wFUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T14:45:31.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DailyQuests.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\DailyQuests.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\DailyQuests.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\DailyQuests.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\DailyQuests.cshtml",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAAwCoBAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T05:58:00.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Analytics.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Analytics.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Analytics.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Analytics.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Analytics.cshtml",
+              "ViewState": "AgIAANEBAAAAAAAAAAAkwOUBAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T12:47:54.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Course.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\Course.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T16:14:50.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EditCourse.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\EditCourse.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\EditCourse.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\EditCourse.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\EditCourse.cshtml",
+              "ViewState": "AgIAABsBAAAAAAAAAAAwwDwBAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T21:41:46.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Progress.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Progress.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Progress.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Progress.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Progress.cshtml",
+              "ViewState": "AgIAALABAAAAAAAAAADwv8kBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T11:40:20.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TeacherAnalyticsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\TeacherAnalyticsViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\TeacherAnalyticsViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\TeacherAnalyticsViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\TeacherAnalyticsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:23:37.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CreateCourse.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\CreateCourse.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\CreateCourse.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\CreateCourse.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\CreateCourse.cshtml",
+              "ViewState": "AgIAANUAAAAAAAAAAAAwwOYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T15:36:01.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "LessonTask.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\LessonTask.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\LessonTask.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\LessonTask.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\LessonTask.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA/wB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T12:00:22.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Module.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Module.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\Module.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Module.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\Module.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:25:09.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ReviewTask.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\ReviewTask.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\ReviewTask.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\ReviewTask.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\ReviewTask.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMQBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T12:11:53.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Program.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Program.cs",
+              "RelativeToolTip": "TeachCodIT\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswEUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T01:04:31.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CodeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\DTOs\\CodeRequest.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\DTOs\\CodeRequest.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\DTOs\\CodeRequest.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\DTOs\\CodeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T00:14:17.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CodeExecutionService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\CodeExecutionService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\CodeExecutionService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\CodeExecutionService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\CodeExecutionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T16:34:13.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "GamificationService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\GamificationService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\GamificationService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\GamificationService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\GamificationService.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAAANMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T21:10:58.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "UserDailyLogin.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserDailyLogin.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\UserDailyLogin.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserDailyLogin.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\UserDailyLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:18:24.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Achievement.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Achievement.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\Achievement.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Achievement.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\Achievement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T21:32:19.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UserDailyQuest.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserDailyQuest.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\UserDailyQuest.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserDailyQuest.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\UserDailyQuest.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T19:16:13.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UserAchievement.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserAchievement.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\UserAchievement.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserAchievement.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\UserAchievement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:03:59.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAGsCAAAAAAAAAAAAADoCAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T01:05:57.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Roles.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Roles.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\Roles.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Roles.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\Roles.cshtml",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAcwLcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:37:53.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAcwBkBAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:33:19.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "DailyQuests.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DailyQuests.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\DailyQuests.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DailyQuests.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\DailyQuests.cshtml",
+              "ViewState": "AgIAANUAAAAAAAAAAAAcwN4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:49:10.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Courses.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Courses.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\Courses.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Courses.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\Courses.cshtml",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAAAOoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:41:02.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Achievements.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Achievements.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\Achievements.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\Achievements.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\Achievements.cshtml",
+              "ViewState": "AgIAANMAAAAAAAAAAAAcwN8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:48:16.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "DailyLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\DailyLogin.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\DailyLogin.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\DailyLogin.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\DailyLogin.cshtml",
+              "ViewState": "AgIAAKUBAAAAAAAAAAAcwMsBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T20:27:37.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Lesson.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Lesson.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\Lesson.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Lesson.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\Lesson.cshtml",
+              "ViewState": "AgIAAMgBAAAAAAAAAAAcwNsBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T08:09:45.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "WeakTopics.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\WeakTopics.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\WeakTopics.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\WeakTopics.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\WeakTopics.cshtml",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAAAPcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-26T20:59:12.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\History.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\History.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\History.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\History.cshtml",
+              "ViewState": "AgIAAIIBAAAAAAAAAAAAAJUBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T05:58:43.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Leaderboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Leaderboard.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\Leaderboard.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\Leaderboard.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\Leaderboard.cshtml",
+              "ViewState": "AgIAAMoBAAAAAAAAAAAcwM4BAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T18:54:13.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AllCourses.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\AllCourses.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Student\\AllCourses.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Student\\AllCourses.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Student\\AllCourses.cshtml",
+              "ViewState": "AgIAACgBAAAAAAAAAAAcwEABAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T05:56:15.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Settings.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Settings.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\Settings.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\Settings.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\Settings.cshtml",
+              "ViewState": "AgIAAN4BAAAAAAAAAIBJwOwBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T15:27:46.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TeachCodIT\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T19:37:01.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "SetDeadline.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\SetDeadline.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\SetDeadline.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\SetDeadline.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\SetDeadline.cshtml",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAcwOoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T12:16:54.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "EditLesson.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\EditLesson.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\EditLesson.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\EditLesson.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\EditLesson.cshtml",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAcwO4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T12:39:55.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "CreateLesson.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\CreateLesson.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\CreateLesson.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\CreateLesson.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\CreateLesson.cshtml",
+              "ViewState": "AgIAALgAAAAAAAAAAAAcwMQAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T21:46:10.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "EditModule.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\EditModule.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\EditModule.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\EditModule.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\EditModule.cshtml",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAcwA0BAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T12:41:38.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CreateModule.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\CreateModule.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Teacher\\CreateModule.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Teacher\\CreateModule.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Teacher\\CreateModule.cshtml",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAcwMwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T21:44:09.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFsFAAAAAAAAAAAcwHQFAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T20:24:50.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "CreateAchievement.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\CreateAchievement.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\CreateAchievement.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\CreateAchievement.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\CreateAchievement.cshtml",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAcwNEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:48:30.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "CreateCourse.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\CreateCourse.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\CreateCourse.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\CreateCourse.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\CreateCourse.cshtml",
+              "ViewState": "AgIAANgAAAAAAAAAAAAcwP4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:47:27.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "CreateDailyQuest.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\CreateDailyQuest.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\CreateDailyQuest.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\CreateDailyQuest.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\CreateDailyQuest.cshtml",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAcwNEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:49:21.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "CreateRole.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\CreateRole.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\CreateRole.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\CreateRole.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\CreateRole.cshtml",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAcwKsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:38:24.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "DeleteAchievement.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteAchievement.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\DeleteAchievement.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteAchievement.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\DeleteAchievement.cshtml",
+              "ViewState": "AgIAALIAAAAAAAAAAAAcwNgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:48:56.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "DeleteCourse.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteCourse.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\DeleteCourse.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteCourse.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\DeleteCourse.cshtml",
+              "ViewState": "AgIAALMAAAAAAAAAAAAcwNkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:47:55.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "DeleteDailyQuest.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteDailyQuest.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\DeleteDailyQuest.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteDailyQuest.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\DeleteDailyQuest.cshtml",
+              "ViewState": "AgIAALIAAAAAAAAAAAAcwNgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:49:48.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "DeleteRole.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteRole.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\DeleteRole.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteRole.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\DeleteRole.cshtml",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAcwMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:40:37.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "DeleteUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteUser.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\DeleteUser.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\DeleteUser.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\DeleteUser.cshtml",
+              "ViewState": "AgIAALcAAAAAAAAAAAAcwN0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:37:18.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "EditAchievement.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditAchievement.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\EditAchievement.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditAchievement.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\EditAchievement.cshtml",
+              "ViewState": "AgIAALwAAAAAAAAAAAAcwOIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:48:43.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "EditCourse.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditCourse.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\EditCourse.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditCourse.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\EditCourse.cshtml",
+              "ViewState": "AgIAANwAAAAAAAAAAAAcwAIBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:47:41.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "EditDailyQuest.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditDailyQuest.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\EditDailyQuest.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditDailyQuest.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\EditDailyQuest.cshtml",
+              "ViewState": "AgIAALwAAAAAAAAAAAAcwOIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:49:33.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "EditRole.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditRole.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\EditRole.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditRole.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\EditRole.cshtml",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAcwNMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T12:38:48.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "EditUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditUser.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Admin\\EditUser.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Admin\\EditUser.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Admin\\EditUser.cshtml",
+              "ViewState": "AgIAANgAAAAAAAAAAAAcwP4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:15:57.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAADECAAAAAAAAAAAcwFcCAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T02:10:26.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "UserTaskAttemptApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\UserTaskAttemptApiService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\UserTaskAttemptApiService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\UserTaskAttemptApiService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\UserTaskAttemptApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T20:35:45.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "UserApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\UserApiService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\UserApiService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\UserApiService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\UserApiService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswCgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:58:25.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "TaskOptionApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\TaskOptionApiService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\TaskOptionApiService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\TaskOptionApiService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\TaskOptionApiService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA7wCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:02:46.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "TaskReviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\TaskReviewViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\TaskReviewViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\TaskReviewViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\TaskReviewViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T20:37:41.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "UserTaskAttempt.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserTaskAttempt.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\UserTaskAttempt.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserTaskAttempt.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\UserTaskAttempt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T22:06:38.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "CourseApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\CourseApiService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\CourseApiService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\CourseApiService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\CourseApiService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA7wB0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T20:37:56.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "DailyQuestApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\DailyQuestApiService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\DailyQuestApiService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\DailyQuestApiService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\DailyQuestApiService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:06:27.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "LessonApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\LessonApiService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\LessonApiService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\LessonApiService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\LessonApiService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA7wCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T15:35:34.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "LessonTaskApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\LessonTaskApiService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\LessonTaskApiService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\LessonTaskApiService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\LessonTaskApiService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA7wCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:07:45.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "ModuleApiService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\ModuleApiService.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Services\\ModuleApiService.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Services\\ModuleApiService.cs",
+              "RelativeToolTip": "TeachCodIT\\Services\\ModuleApiService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswB4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:38:09.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\UserProfile.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T13:19:52.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\StudentCourse.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\StudentCourse.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\StudentCourse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:46:50.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\Role.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T19:19:01.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "DailyQuest.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\DailyQuest.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\DailyQuest.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\DailyQuest.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\DailyQuest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T14:36:53.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "WeakTopicViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\WeakTopicViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\WeakTopicViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\WeakTopicViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\WeakTopicViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T19:52:19.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "TeacherSettingsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\TeacherSettingsViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\TeacherSettingsViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\TeacherSettingsViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\TeacherSettingsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T15:35:13.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "TeacherProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\TeacherProfileViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\TeacherProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\TeacherProfileViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\TeacherProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T15:34:33.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "TaskOptionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\TaskOptionViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\TaskOptionViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\TaskOptionViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\TaskOptionViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T01:58:09.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "SettingsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\SettingsViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\SettingsViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\SettingsViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\SettingsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T08:33:10.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "ProgressChartPoint.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\ProgressChartPoint.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\ProgressChartPoint.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\ProgressChartPoint.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\ProgressChartPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T19:53:55.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "ModuleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\ModuleViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\ModuleViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\ModuleViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\ModuleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:10:22.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "LessonViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\LessonViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\LessonViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\LessonViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\LessonViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T16:15:55.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "LessonItemViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\LessonItemViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\LessonItemViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\LessonItemViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\LessonItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:09:42.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "DailyLoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\DailyLoginViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\DailyLoginViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\DailyLoginViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\DailyLoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T01:54:16.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "CourseDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\CourseDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\CourseDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\CourseDetailsViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\CourseDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T19:22:40.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "CompleteQuestRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\CompleteQuestRequest.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\CompleteQuestRequest.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\CompleteQuestRequest.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\CompleteQuestRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:22:34.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "AdminSettingsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\AdminSettingsViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\AdminSettingsViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\AdminSettingsViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\AdminSettingsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T15:03:20.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "AdminProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\AdminProfileViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\AdminProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\AdminProfileViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\AdminProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:38:16.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "AdminDashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ViewModels\\AdminDashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ViewModels\\AdminDashboardViewModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA4wBwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T01:52:27.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "TeachCodIT\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAIBJwCUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T19:25:46.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TeachCodIT\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TeachCodIT\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:01:18.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TeachCodIT\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\\u0414\u0430\u0440\u0438\u043A\u043E\\source\\repos\\TeachCodIT\\TeachCodIT\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TeachCodIT\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAqwGIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T08:58:40.114Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 313,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
